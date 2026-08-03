@@ -55,8 +55,9 @@ Al agregar o renombrar una página, actualizá **las cuatro**:
 
 ## Convenciones
 
-- **Nunca commitear directo a `main`**: rama + PR. Pages publica desde `main`, así
-  que un push directo es un deploy a producción sin revisión.
+- **La rama por defecto de este repo es `master`, no `main`.**
+- **Nunca commitear directo a `master`**: rama + PR. Pages publica desde `master`,
+  así que un push directo es un deploy a producción sin revisión.
 - Dominio con ñ: en cualquier configuración técnica (DNS, Railway, certificados)
   va **punycode** (`xn--antua-rta.com.ar`); en el contenido visible y en el
   sitemap va la ñ.
